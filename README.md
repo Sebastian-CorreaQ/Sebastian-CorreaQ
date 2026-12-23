@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Juan Sebastian Correa
 
-<!--
-**Sebastian-CorreaQ/Sebastian-CorreaQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical engineer turned data and AI practitioner, based in Melbourne.
+I combine an engineering background with a Master of IT (Artificial Intelligence) to turn operational data into decisions.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A portfolio of connected projects on industrial and maintenance data, from exploratory analysis and SQL to dashboards and machine learning for equipment manuals
+
+**Currently working on:** Predictive maintenance data analysis (Python, pandas)
+
+## Tech I use
+- **Languages:** Python, SQL
+- **Data:** pandas, Jupyter, Matplotlib, seaborn
+- **Tools:** Git, GitHub, VS Code
+- **Learning next:** Power BI, scikit-learn, FastAPI, Docker, LLM applications (RAG)
+
+## Projects
+
+| Project | What it shows | Status |
+| --- | --- | --- |
+| Predictive maintenance EDA | Python, data cleaning, engineering features, insights | In progress |
+| Maintenance SQL analysis | Database design, SQL queries | Planned |
+| Plant performance dashboard | Power BI, DAX | Planned |
+
+## Background
+
+- Bachelor of Mechanical Engineering
+- Master of Information Technology, specialization in Artificial Intelligence
+- Capstone: backend development (CRUD operations, user registration, database)
+
+## Contact
+
+- LinkedIn: www.linkedin.com/in/juan-sebatian-correa-quiñonez-898666222

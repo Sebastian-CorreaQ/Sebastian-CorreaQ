@@ -5,7 +5,7 @@ I combine an engineering background with a Master of IT (Artificial Intelligence
 
 ## What I'm building
 
-A portfolio of connected projects on industrial and maintenance data, from exploratory analysis and SQL to dashboards and machine learning for equipment manuals
+A portfolio of connected projects on industrial and maintenance data, from exploratory analysis and SQL to dashboards, machine learning, cloud deployment, and an AI assistant for equipment manuals.
 
 **Currently working on:** Predictive maintenance data analysis (Python, pandas)
 

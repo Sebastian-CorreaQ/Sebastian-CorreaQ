@@ -31,4 +31,4 @@ A portfolio of connected projects on industrial and maintenance data, from explo
 
 ## Contact
 
-- LinkedIn: www.linkedin.com/in/juan-sebatian-correa-quiñonez-898666222
+- LinkedIn: www.linkedin.com/in/juan-sebastian-correa-quinonez

@@ -19,14 +19,14 @@ A portfolio of connected projects on industrial and maintenance data, from explo
 
 | Project | What it shows | Status |
 | --- | --- | --- |
-| Predictive maintenance EDA | Python, data cleaning, engineering features, insights | In progress |
+| Predictive maintenance EDA | Python, data cleaning, engineering features, insights | Up next |
 | Maintenance SQL analysis | Database design, SQL queries | Planned |
 | Plant performance dashboard | Power BI, DAX | Planned |
 
 ## Background
 
 - Bachelor of Mechanical Engineering
-- Master of Information Technology, specialization in Artificial Intelligence
+- Master of Information Technology, specialisation in Artificial Intelligence
 - Capstone: backend development (CRUD operations, user registration, database)
 
 ## Contact
